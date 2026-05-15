@@ -1,0 +1,5 @@
+# 无 pip 依赖。图形界面优先用 tkinter；若报错 No module named '_tkinter'，
+# 在 macOS Homebrew 上可执行: brew install python-tk@3.14
+# 程序会自动回退到终端 curses 模式。
+# 若改用 pygame，可取消下行注释: pip install -r requirements.txt
+# pygame>=2.5.0
